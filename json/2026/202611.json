@@ -1,1141 +1,1141 @@
 [
   {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
+    "startDate": "2026-11-14T22:30Z",
+    "gameState": "Final",
     "id": 401856857,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "13",
       "nameRaw": "UCF",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "26",
       "nameRaw": "Arizona State",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856858,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "BYU",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Baylor",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856859,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Iowa State",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Cincinnati",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T03:15Z",
-    "gameState": "Scheduled",
-    "id": 401856860,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Colorado",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Houston",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856861,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "West Virginia",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Kansas",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856862,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "TCU",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Kansas State",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856863,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Oklahoma State",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Texas Tech",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856864,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Arizona",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Utah",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-15T00:45Z",
-    "gameState": "Scheduled",
-    "id": 401856882,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Arkansas",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "South Carolina",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856883,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Georgia",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Missouri",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856884,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Kentucky",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Florida",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856885,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "LSU",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Texas",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401856886,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Mississippi State",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Auburn",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856887,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Oklahoma",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Ole Miss",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401856888,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Texas A&M",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Tennessee",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:45Z",
-    "gameState": "Scheduled",
-    "id": 401856889,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Vanderbilt",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Alabama",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T00:00Z",
-    "gameState": "Scheduled",
-    "id": 401858293,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Pittsburgh",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Florida State",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
-    "id": 401858294,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Notre Dame",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Boston College",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
-    "id": 401858295,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Virginia",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "California",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401858296,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Miami",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Duke",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:30Z",
-    "gameState": "Scheduled",
-    "id": 401858297,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Clemson",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Georgia Tech",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401858298,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "North Carolina",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Louisville",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T05:00Z",
-    "gameState": "Scheduled",
-    "id": 401858299,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Virginia Tech",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Stanford",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401858300,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "NC State",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Syracuse",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401858301,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "SMU",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Wake Forest",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
-    "id": 401858518,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Indiana",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "USC",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-15T00:30Z",
-    "gameState": "Scheduled",
-    "id": 401858519,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Iowa",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Purdue",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401858520,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Maryland",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Wisconsin",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T21:15Z",
-    "gameState": "Scheduled",
-    "id": 401858521,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Michigan State",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Washington",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401858522,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Ohio State",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Northwestern",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
-    "id": 401858523,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Oregon",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Michigan",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-15T00:00Z",
-    "gameState": "Scheduled",
-    "id": 401858524,
+    "gameState": "Final",
+    "id": 401856858,
     "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Penn State",
-      "description": ""
+      "teamRank": 10,
+      "currentScore": "28",
+      "nameRaw": "BYU",
+      "description": "8-2"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "Minnesota",
-      "description": ""
+      "currentScore": "7",
+      "nameRaw": "Baylor",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:00Z",
+    "gameState": "Final",
+    "id": 401856859,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "41",
+      "nameRaw": "Iowa State",
+      "description": "5-5"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "13",
+      "nameRaw": "Cincinnati",
+      "description": "5-5"
+    }
+  },
+  {
+    "startDate": "2026-11-14T03:15Z",
+    "gameState": "Final",
+    "id": 401856860,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "42",
+      "nameRaw": "Colorado",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 14,
+      "currentScore": "32",
+      "nameRaw": "Houston",
+      "description": "7-3"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:30Z",
+    "gameState": "Final",
+    "id": 401856861,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "14",
+      "nameRaw": "West Virginia",
+      "description": "5-5"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "37",
+      "nameRaw": "Kansas",
+      "description": "4-6"
+    }
+  },
+  {
+    "startDate": "2026-11-14T19:00Z",
+    "gameState": "Final",
+    "id": 401856862,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "20",
+      "nameRaw": "TCU",
+      "description": "5-5"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "10",
+      "nameRaw": "Kansas State",
+      "description": "4-6"
+    }
+  },
+  {
+    "startDate": "2026-11-15T02:30Z",
+    "gameState": "Final",
+    "id": 401856863,
+    "home": {
+      "teamRank": 25,
+      "currentScore": "27",
+      "nameRaw": "Oklahoma State",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 12,
+      "currentScore": "52",
+      "nameRaw": "Texas Tech",
+      "description": "9-1"
+    }
+  },
+  {
+    "startDate": "2026-11-15T03:30Z",
+    "gameState": "Final",
+    "id": 401856864,
+    "home": {
+      "teamRank": 23,
+      "currentScore": "39",
+      "nameRaw": "Arizona",
+      "description": "7-3"
+    },
+    "away": {
+      "teamRank": 2,
+      "currentScore": "40",
+      "nameRaw": "Utah",
+      "description": "10-0"
+    }
+  },
+  {
+    "startDate": "2026-11-15T00:45Z",
+    "gameState": "Final",
+    "id": 401856882,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "34",
+      "nameRaw": "Arkansas",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 17,
+      "currentScore": "6",
+      "nameRaw": "South Carolina",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:30Z",
+    "gameState": "Final",
+    "id": 401856883,
+    "home": {
+      "teamRank": 1,
+      "currentScore": "48",
+      "nameRaw": "Georgia",
+      "description": "9-1"
+    },
+    "away": {
+      "teamRank": 22,
+      "currentScore": "21",
+      "nameRaw": "Missouri",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T23:15Z",
+    "gameState": "Final",
+    "id": 401856884,
+    "home": {
+      "teamRank": 11,
+      "currentScore": "14",
+      "nameRaw": "Kentucky",
+      "description": "7-3"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "21",
+      "nameRaw": "Florida",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-15T00:30Z",
+    "gameState": "Final",
+    "id": 401856885,
+    "home": {
+      "teamRank": 21,
+      "currentScore": "21",
+      "nameRaw": "LSU",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 6,
+      "currentScore": "22",
+      "nameRaw": "Texas",
+      "description": "8-2"
+    }
+  },
+  {
+    "startDate": "2026-11-14T21:15Z",
+    "gameState": "Final",
+    "id": 401856886,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "9",
+      "nameRaw": "Mississippi State",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "41",
+      "nameRaw": "Auburn",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-15T18:00Z",
+    "gameState": "Final",
+    "id": 401856887,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "24",
+      "nameRaw": "Oklahoma",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 19,
+      "currentScore": "17",
+      "nameRaw": "Ole Miss",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:00Z",
+    "gameState": "Final",
+    "id": 401856888,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "7",
+      "nameRaw": "Texas A&M",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 8,
+      "currentScore": "22",
+      "nameRaw": "Tennessee",
+      "description": "8-2"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:45Z",
+    "gameState": "Final",
+    "id": 401856889,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "6",
+      "nameRaw": "Vanderbilt",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 3,
+      "currentScore": "21",
+      "nameRaw": "Alabama",
+      "description": "8-2"
+    }
+  },
+  {
+    "startDate": "2026-11-14T00:00Z",
+    "gameState": "Final",
+    "id": 401858293,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "10",
+      "nameRaw": "Pittsburgh",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "16",
+      "nameRaw": "Florida State",
+      "description": "5-5"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:30Z",
+    "gameState": "Final",
+    "id": 401858294,
+    "home": {
+      "teamRank": 5,
+      "currentScore": "41",
+      "nameRaw": "Notre Dame",
+      "description": "9-1"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "7",
+      "nameRaw": "Boston College",
+      "description": "4-6"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:30Z",
+    "gameState": "Final",
+    "id": 401858295,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "36",
+      "nameRaw": "Virginia",
+      "description": "5-5"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "7",
+      "nameRaw": "California",
+      "description": "3-7"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:00Z",
+    "gameState": "Final",
+    "id": 401858296,
+    "home": {
+      "teamRank": 7,
+      "currentScore": "36",
+      "nameRaw": "Miami",
+      "description": "9-1"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "25",
+      "nameRaw": "Duke",
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-14T17:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
+    "id": 401858297,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "6",
+      "nameRaw": "Clemson",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "20",
+      "nameRaw": "Georgia Tech",
+      "description": "3-7"
+    }
+  },
+  {
+    "startDate": "2026-11-15T00:00Z",
+    "gameState": "Final",
+    "id": 401858298,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "14",
+      "nameRaw": "North Carolina",
+      "description": "5-5"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "16",
+      "nameRaw": "Louisville",
+      "description": "7-3"
+    }
+  },
+  {
+    "startDate": "2026-11-15T00:30Z",
+    "gameState": "Final",
+    "id": 401858299,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "22",
+      "nameRaw": "Virginia Tech",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "40",
+      "nameRaw": "Stanford",
+      "description": "5-5"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:00Z",
+    "gameState": "Final",
+    "id": 401858300,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "31",
+      "nameRaw": "NC State",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "34",
+      "nameRaw": "Syracuse",
+      "description": "5-5"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:00Z",
+    "gameState": "Final",
+    "id": 401858301,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "7",
+      "nameRaw": "SMU",
+      "description": "7-3"
+    },
+    "away": {
+      "teamRank": 13,
+      "currentScore": "49",
+      "nameRaw": "Wake Forest",
+      "description": "9-1"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:30Z",
+    "gameState": "Final",
+    "id": 401858518,
+    "home": {
+      "teamRank": 9,
+      "currentScore": "27",
+      "nameRaw": "Indiana",
+      "description": "9-1"
+    },
+    "away": {
+      "teamRank": 18,
+      "currentScore": "13",
+      "nameRaw": "USC",
+      "description": "7-3"
+    }
+  },
+  {
+    "startDate": "2026-11-15T00:30Z",
+    "gameState": "Final",
+    "id": 401858519,
+    "home": {
+      "teamRank": 15,
+      "currentScore": "28",
+      "nameRaw": "Iowa",
+      "description": "8-2"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "7",
+      "nameRaw": "Purdue",
+      "description": "3-7"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:00Z",
+    "gameState": "Final",
+    "id": 401858520,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "24",
+      "nameRaw": "Maryland",
+      "description": "4-6"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "21",
+      "nameRaw": "Wisconsin",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T22:30Z",
+    "gameState": "Final",
+    "id": 401858521,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "14",
+      "nameRaw": "Michigan State",
+      "description": "3-7"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "21",
+      "nameRaw": "Washington",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:00Z",
+    "gameState": "Final",
+    "id": 401858522,
+    "home": {
+      "teamRank": 20,
+      "currentScore": "28",
+      "nameRaw": "Ohio State",
+      "description": "7-3"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "19",
+      "nameRaw": "Northwestern",
+      "description": "6-4"
+    }
+  },
+  {
+    "startDate": "2026-11-14T20:30Z",
+    "gameState": "Final",
+    "id": 401858523,
+    "home": {
+      "teamRank": 16,
+      "currentScore": "31",
+      "nameRaw": "Oregon",
+      "description": "7-3"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "7",
+      "nameRaw": "Michigan",
+      "description": "5-5"
+    }
+  },
+  {
+    "startDate": "2026-11-15T00:00Z",
+    "gameState": "Final",
+    "id": 401858524,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "42",
+      "nameRaw": "Penn State",
+      "description": "6-4"
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "14",
+      "nameRaw": "Minnesota",
+      "description": "5-5"
+    }
+  },
+  {
+    "startDate": "2026-11-14T17:30Z",
+    "gameState": "Final",
     "id": 401858525,
     "home": {
       "teamRank": 99,
       "currentScore": "0",
       "nameRaw": "Rutgers",
-      "description": ""
+      "description": "2-8"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "31",
       "nameRaw": "Nebraska",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-14T02:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401858526,
     "home": {
-      "teamRank": 99,
-      "currentScore": "0",
+      "teamRank": 4,
+      "currentScore": "22",
       "nameRaw": "UCLA",
-      "description": ""
+      "description": "10-0"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "14",
       "nameRaw": "Illinois",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-14T23:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401860914,
     "home": {
-      "teamRank": 99,
-      "currentScore": "0",
+      "teamRank": 24,
+      "currentScore": "46",
       "nameRaw": "Boise State",
-      "description": ""
+      "description": "9-1"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "41",
       "nameRaw": "Oregon State",
-      "description": ""
+      "description": "5-5"
     }
   },
   {
     "startDate": "2026-11-15T02:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401860915,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "30",
       "nameRaw": "San Diego State",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "13",
       "nameRaw": "Utah State",
-      "description": ""
+      "description": "4-6"
     }
   },
   {
     "startDate": "2026-11-14T21:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401860916,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "37",
       "nameRaw": "Texas State",
-      "description": ""
+      "description": "6-4"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "35",
       "nameRaw": "Fresno State",
-      "description": ""
+      "description": "5-5"
     }
   },
   {
-    "startDate": "2026-11-15T03:30Z",
-    "gameState": "Scheduled",
+    "startDate": "2026-11-15T03:45Z",
+    "gameState": "Final",
     "id": 401860917,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "73",
       "nameRaw": "Washington State",
-      "description": ""
+      "description": "2-8"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "7",
       "nameRaw": "Colorado State",
-      "description": ""
+      "description": "3-7"
     }
   },
   {
     "startDate": "2026-11-14T17:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401861967,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "46",
       "nameRaw": "UConn",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "22",
       "nameRaw": "James Madison",
-      "description": ""
+      "description": "8-3"
     }
   },
   {
     "startDate": "2026-11-13T01:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401862824,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "41",
       "nameRaw": "South Florida",
-      "description": ""
+      "description": "6-4"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "52",
       "nameRaw": "Memphis",
-      "description": ""
+      "description": "8-2"
     }
   },
   {
     "startDate": "2026-11-14T18:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401862825,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "16",
       "nameRaw": "Charlotte",
-      "description": ""
+      "description": "1-9"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "17",
       "nameRaw": "East Carolina",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
-    "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
+    "startDate": "2026-11-15T00:15Z",
+    "gameState": "Final",
     "id": 401862826,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "38",
       "nameRaw": "Tulsa",
-      "description": ""
+      "description": "6-4"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "21",
       "nameRaw": "Florida Atlantic",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-15T02:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401862827,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "35",
       "nameRaw": "UTSA",
-      "description": ""
+      "description": "8-2"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "16",
       "nameRaw": "North Texas",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
-    "startDate": "2026-11-14T19:00Z",
-    "gameState": "Scheduled",
+    "startDate": "2026-11-14T21:30Z",
+    "gameState": "Final",
     "id": 401862828,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "17",
       "nameRaw": "Rice",
-      "description": ""
+      "description": "1-9"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "20",
       "nameRaw": "Tulane",
-      "description": ""
+      "description": "5-5"
     }
   },
   {
     "startDate": "2026-11-14T18:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401862829,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "10",
       "nameRaw": "Temple",
-      "description": ""
+      "description": "2-8"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "36",
       "nameRaw": "UAB",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401864536,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "7",
       "nameRaw": "Northern Illinois",
-      "description": ""
+      "description": "0-10"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "28",
       "nameRaw": "Nevada",
-      "description": ""
+      "description": "4-6"
     }
   },
   {
     "startDate": "2026-11-15T04:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401864537,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "13",
       "nameRaw": "Hawai'i",
-      "description": ""
+      "description": "3-7"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "21",
       "nameRaw": "North Dakota State",
-      "description": ""
+      "description": "8-2"
     }
   },
   {
     "startDate": "2026-11-15T00:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401864538,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "24",
       "nameRaw": "Air Force",
-      "description": ""
+      "description": "8-2"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "3",
       "nameRaw": "San José State",
-      "description": ""
+      "description": "5-6"
     }
   },
   {
     "startDate": "2026-11-15T00:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401864539,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "17",
       "nameRaw": "New Mexico",
-      "description": ""
+      "description": "8-2"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "21",
       "nameRaw": "UNLV",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-15T03:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401864540,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "15",
       "nameRaw": "UTEP",
-      "description": ""
+      "description": "1-9"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "27",
       "nameRaw": "Wyoming",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-11T00:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401866458,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "14",
       "nameRaw": "Akron",
-      "description": ""
+      "description": "1-9"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "42",
       "nameRaw": "Western Michigan",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-11T00:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401866459,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "33",
       "nameRaw": "Bowling Green",
-      "description": ""
+      "description": "3-7"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "28",
       "nameRaw": "Kent State",
-      "description": ""
+      "description": "3-7"
     }
   },
   {
     "startDate": "2026-11-11T01:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401866460,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "34",
       "nameRaw": "Miami (OH)",
-      "description": ""
+      "description": "6-4"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "17",
       "nameRaw": "Ohio",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-12T00:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401866461,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "7",
       "nameRaw": "Ball State",
-      "description": ""
+      "description": "3-7"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "28",
       "nameRaw": "Buffalo",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-12T00:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401866462,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "28",
       "nameRaw": "Central Michigan",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "7",
       "nameRaw": "Sacramento State",
-      "description": ""
+      "description": "2-9"
     }
   },
   {
     "startDate": "2026-11-12T00:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401866463,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "24",
       "nameRaw": "Toledo",
-      "description": ""
+      "description": "8-2"
     },
     "away": {
       "teamRank": 99,
       "currentScore": "0",
       "nameRaw": "Massachusetts",
-      "description": ""
+      "description": "5-5"
     }
   },
   {
     "startDate": "2026-11-14T23:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401869928,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "16",
       "nameRaw": "Marshall",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "20",
       "nameRaw": "App State",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-14T18:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401869937,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "28",
       "nameRaw": "Coastal Carolina",
-      "description": ""
+      "description": "4-6"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "21",
       "nameRaw": "Arkansas State",
-      "description": ""
+      "description": "4-6"
     }
   },
   {
     "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401869952,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "17",
       "nameRaw": "Georgia State",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "34",
       "nameRaw": "Georgia Southern",
-      "description": ""
+      "description": "6-4"
     }
   },
   {
     "startDate": "2026-11-13T02:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401869969,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "21",
       "nameRaw": "UL Monroe",
-      "description": ""
+      "description": "2-8"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "42",
       "nameRaw": "Louisiana",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401870752,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "34",
       "nameRaw": "Western Kentucky",
-      "description": ""
+      "description": "4-6"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "24",
       "nameRaw": "Jacksonville State",
-      "description": ""
+      "description": "7-3"
     }
   },
   {
     "startDate": "2026-11-14T19:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401870769,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "7",
       "nameRaw": "Sam Houston",
-      "description": ""
+      "description": "1-9"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "26",
       "nameRaw": "Kennesaw State",
-      "description": ""
+      "description": "4-6"
     }
   },
   {
     "startDate": "2026-11-14T20:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401870796,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "27",
       "nameRaw": "Missouri State",
-      "description": ""
+      "description": "4-6"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "21",
       "nameRaw": "New Mexico State",
-      "description": ""
+      "description": "3-7"
     }
   },
   {
     "startDate": "2026-11-14T20:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401871060,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "24",
       "nameRaw": "Delaware",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "16",
       "nameRaw": "Florida International",
-      "description": ""
+      "description": "4-6"
     }
   },
   {
     "startDate": "2026-11-14T20:30Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401871061,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "28",
       "nameRaw": "Liberty",
-      "description": ""
+      "description": "9-1"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "23",
       "nameRaw": "Middle Tennessee",
-      "description": ""
+      "description": "5-5"
     }
   },
   {
     "startDate": "2026-11-14T22:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401871099,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "63",
       "nameRaw": "Louisiana Tech",
-      "description": ""
+      "description": "8-2"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "31",
       "nameRaw": "Southern Miss",
-      "description": ""
+      "description": "3-7"
     }
   },
   {
     "startDate": "2026-11-15T00:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401871100,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "27",
       "nameRaw": "South Alabama",
-      "description": ""
+      "description": "5-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "14",
       "nameRaw": "Troy",
-      "description": ""
+      "description": "4-6"
     }
   }
 ]

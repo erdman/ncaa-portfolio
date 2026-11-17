@@ -68,7 +68,7 @@
     }
   },
   {
-    "startDate": "2026-12-04T05:00Z",
+    "startDate": "2026-12-05T00:00Z",
     "gameState": "Scheduled",
     "id": 401869535,
     "home": {
@@ -108,7 +108,7 @@
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Boise State",
       "description": ""
     },
     "away": {
@@ -156,6 +156,142 @@
     "startDate": "2026-12-05T02:00Z",
     "gameState": "Scheduled",
     "id": 401874049,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934103,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934104,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934105,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934106,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934107,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934108,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934109,
+    "home": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    },
+    "away": {
+      "teamRank": 99,
+      "currentScore": "0",
+      "nameRaw": "TBD",
+      "description": ""
+    }
+  },
+  {
+    "startDate": "2026-12-05T05:00Z",
+    "gameState": "Scheduled",
+    "id": 401934110,
     "home": {
       "teamRank": 99,
       "currentScore": "0",
