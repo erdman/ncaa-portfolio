@@ -1,9 +1,9 @@
 {
-	"cfp"   : [],
+	"cfp"   : [401874295, 401874296, 401874297, 401874298, 401874299, 401874300, 401874301, 401874320, 401874321, 401874322, 401874342],
 	"_comment1":  "cfp indicates the games that should award a three point bonus to the winner",
-	"first_round"   : [],
+	"first_round"   : [401874295, 401874296, 401874297, 401874298],
 	"_comment2":	"only the losers of these games get their bowl invite bonuses -- all teams in elite eight get their bowl invite bonus there",
-	"championships"   : [],
+	"championships"   : [401874300, 401874301, 401874322],
 	"_comment3":	"indicates the subsequent CFP games that are not eligible for 10pt bowl game invite bonus.",
 	"playoffs":	   [],
 	"new_years_fours": []
