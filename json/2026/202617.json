@@ -74,7 +74,7 @@
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Utah",
       "description": ""
     },
     "away": {
@@ -119,13 +119,13 @@
     }
   },
   {
-    "startDate": "2027-01-01T05:00Z",
+    "startDate": "2027-01-01T17:00Z",
     "gameState": "Scheduled",
     "id": 401874320,
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Notre Dame",
       "description": ""
     },
     "away": {
@@ -136,13 +136,13 @@
     }
   },
   {
-    "startDate": "2027-01-01T05:00Z",
+    "startDate": "2027-01-02T01:00Z",
     "gameState": "Scheduled",
     "id": 401874321,
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Wake Forest",
       "description": ""
     },
     "away": {
@@ -170,13 +170,13 @@
     }
   },
   {
-    "startDate": "2027-01-01T05:00Z",
+    "startDate": "2027-01-01T21:00Z",
     "gameState": "Scheduled",
     "id": 401874342,
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Georgia",
       "description": ""
     },
     "away": {
@@ -329,13 +329,13 @@
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Miami (OH)",
       "description": ""
     },
     "away": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Delaware",
       "description": ""
     }
   },
@@ -448,7 +448,7 @@
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "UNLV",
       "description": ""
     },
     "away": {
@@ -499,7 +499,7 @@
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "North Carolina",
       "description": ""
     },
     "away": {
@@ -513,23 +513,6 @@
     "startDate": "2026-12-26T22:30Z",
     "gameState": "Scheduled",
     "id": 401874420,
-    "home": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "TBD",
-      "description": ""
-    },
-    "away": {
-      "teamRank": 99,
-      "currentScore": "0",
-      "nameRaw": "TBD",
-      "description": ""
-    }
-  },
-  {
-    "startDate": "2026-12-12T17:00Z",
-    "gameState": "Scheduled",
-    "id": 401874421,
     "home": {
       "teamRank": 99,
       "currentScore": "0",
@@ -618,13 +601,13 @@
     "home": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Oregon",
       "description": ""
     },
     "away": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Houston",
       "description": ""
     }
   },
@@ -641,7 +624,7 @@
     "away": {
       "teamRank": 99,
       "currentScore": "0",
-      "nameRaw": "TBD",
+      "nameRaw": "Louisville",
       "description": ""
     }
   },
@@ -799,7 +782,7 @@
     }
   },
   {
-    "startDate": "2026-12-16T05:00Z",
+    "startDate": "2026-12-17T00:30Z",
     "gameState": "Scheduled",
     "id": 401932016,
     "home": {
