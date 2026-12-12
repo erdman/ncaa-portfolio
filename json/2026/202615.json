@@ -1,19 +1,19 @@
 [
   {
     "startDate": "2026-12-12T20:00Z",
-    "gameState": "Scheduled",
+    "gameState": "Final",
     "id": 401862844,
     "home": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "27",
       "nameRaw": "Army",
-      "description": ""
+      "description": "7-5"
     },
     "away": {
       "teamRank": 99,
-      "currentScore": "0",
+      "currentScore": "24",
       "nameRaw": "Navy",
-      "description": ""
+      "description": "5-7"
     }
   }
 ]
